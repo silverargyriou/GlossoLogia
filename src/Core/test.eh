@@ -3,4 +3,7 @@
 //
 Hello omg!
 //
+
+fn hello(world, bye)
+
 10 + 10
